@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header img{
+    display: block;
+    align-self: center;
+    width: 60vw;
+}
+
+.parte1{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    
+
+}
+
+section {
+    min-height: 100vh;
+    margin-top: vh;
+}
+
+
+    
+    
+.parte1 p{
+    text-align: center;
+    font-size: 4vw;
+    margin-bottom: 3vh;
+    
+}
+
+.parte1 h1{
+    text-align: center;
+    font-size: 8vw;
+    margin-top: -2vh;
+    
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    background: #aab;
+    height: 7vh;
+    overflow-x: auto;
+
+    
+
+}
+
+li {
+    list-style: none;
+    align-content: center;
+
+} 
+
+a{
+    
+text-decoration: none;
+color: black;
+text-transform: capitalize;
+font-size: 3vw;
+
+   
+}
+
+h2{
+    text-align: center;
+    font-size: 5vw;
+    margin-bottom: 10vh;
+    margin-top: 10vh;
+}
+
+#sobreMim{
+    margin-top: 11vh;
+    margin-bottom: 11vh;
+}
+
+#sobreMim p{
+font-size: 4vw;
+text-align: center;
+}
+
+#projetos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1vw;
+    margin: 0 5vw;
+
+}
+
+
+section img{
+    
+    border-bottom: 0.4vh dashed #00f;
+    size-adjust: cover;
+    width: 100%;
+    height: auto;
+    }
+
+section p{
+    text-align: center;
+    font-size: 3vw
+}
+
+.projeto{
+    border: 0.4vw dashed #00f;
+    width: 25vw ;
+}
+
+.projeto p{
+    font-size: 2vw;
+}
+
+
+
+table{
+    border-collapse: collapse;
+    font-size: 5vw;
+    display: flex;
+    justify-content: center;
+}
+
+th, td {
+    border: 1px solid #00f;
+    padding: 5vw;
+    padding: 1vh;
+    text-align: center;
+
+}
+
+h3{
+ font-size: 5vw;   
+ color: #00f;
+ margin-bottom: 2vh;
+ margin-left: 10vw;
+ margin-top: 10vh;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+form input{
+    font-size: 3vw;
+
+}
+
+.ultima{
+    border: 1vw solid #aab;
+    margin-left: 10vw;
+    
+}
+
+#contato p{
+    font-size: 4vw;
+    margin-left: 10vw;
+    margin-right: 10vw;
+
+}
+
+.contatos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+.enviar{
+    text-align: start;
+    font-size: large;
+    
+}
+
+.reset{
+    text-align: end;
+    font-size: large;
+
+}
+
+footer{
+    background-color: #00f;
+    height: 10vh;
+   
+    display: flex;
+    align-items: center;
+    
+  
+   
+}
+
+footer a{
+    color: #fff;
+    align-content: center;
+    
+}
+
+#final{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5vw;
+    width: 100%;  
+}
+
+
+
+
+
+a:hover{
+    
+}
+
+
+
+
+body{
+    background-image: url("../imgs/fundo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+
+
